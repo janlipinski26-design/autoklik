@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autoklik",
+  "version": "1.0.0",
+  "name": "AutoKlik",
+  "description": "28 klikniec LPM, przerwa 3:10, i od nowa.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autoklik.AutoKlik"] },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
