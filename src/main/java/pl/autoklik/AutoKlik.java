@@ -14,7 +14,7 @@ import org.lwjgl.glfw.GLFW;
 public class AutoKlik implements ClientModInitializer {
     // Ustawienia (20 tickow = 1 sekunda)
     private static final int CLICKS = 28;
-    private static final int CLICK_DELAY = 48;               // 2,4 s miedzy kliknieciami
+    private static final int CLICK_DELAY = 38;               // 2,4 s miedzy kliknieciami
     private static final int PAUSE = (3 * 60 + 10) * 20;     // 3 min 10 s
 
     private boolean enabled = false;
